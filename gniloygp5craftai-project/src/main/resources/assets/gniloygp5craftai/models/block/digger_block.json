@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gniloygp5craftai:block/digger_block"
+  }
+}
