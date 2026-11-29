@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "gniloygp5craftai:item/gp5_filter"
+  }
+}

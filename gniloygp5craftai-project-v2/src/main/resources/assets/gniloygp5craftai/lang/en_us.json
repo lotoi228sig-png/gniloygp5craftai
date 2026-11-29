@@ -1,0 +1,34 @@
+{
+  "creativetab.gniloygp5craftai.main": "gniloygp5craftai",
+  "item.gniloygp5craftai.digger_item": "Digger Item",
+  "block.gniloygp5craftai.digger_block": "Digger Block",
+
+  "item.gniloygp5craftai.gas_mask_bag": "Gas Mask Bag",
+  "item.gniloygp5craftai.gp5_mask": "GP-5 Gas Mask",
+  "item.gniloygp5craftai.gp5_filter": "GP-5 Filter",
+  "item.gniloygp5craftai.filter_cap": "Filter Cap",
+  "item.gniloygp5craftai.filter_seal": "Filter Seal",
+  "item.gniloygp5craftai.film_case": "Anti-Fog Film Case",
+  "item.gniloygp5craftai.antifog_film": "Anti-Fog Film",
+
+  "container.gniloygp5craftai.bag": "Gas Mask Bag",
+  "container.gniloygp5craftai.filter": "GP-5 Filter",
+  "container.gniloygp5craftai.case": "Anti-Fog Film Case",
+  "container.gniloygp5craftai.mask": "GP-5 Gas Mask",
+
+  "gui.gniloygp5craftai.bag.slot0": "Mask",
+  "gui.gniloygp5craftai.bag.slot1": "Filter",
+  "gui.gniloygp5craftai.bag.slot2": "Case",
+  "gui.gniloygp5craftai.filter.slot0": "Cap",
+  "gui.gniloygp5craftai.filter.slot1": "Seal",
+  "gui.gniloygp5craftai.case.slot0": "Films",
+  "gui.gniloygp5craftai.mask.slot0": "Left lens",
+  "gui.gniloygp5craftai.mask.slot1": "Right lens",
+  "gui.gniloygp5craftai.mask.slot2": "Filter",
+
+  "gui.gniloygp5craftai.minigame.bag": "Press both snap buttons",
+  "gui.gniloygp5craftai.minigame.case": "Press the lid",
+
+  "message.gniloygp5craftai.sniff": "Filter durability: %s%%",
+  "message.gniloygp5craftai.sniff_closed": "The filter is sealed. Remove the cap and the seal first."
+}
