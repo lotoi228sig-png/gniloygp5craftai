@@ -8,6 +8,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gniloygp5craftai-project-v2
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -30,4 +33,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: gniloygp5craftai
-          path: build/libs/*.jar
+          path: gniloygp5craftai-project-v2/build/libs/*.jar
